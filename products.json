@@ -1,0 +1,37 @@
+{
+ "about": "Real products in the layout. To add one: paste its link in url, fill in name, size (inches, facing its front: width side to side, depth front to back, height) and weight, say where the numbers came from and how sure they are, then place it in layout.json with {\"product\": \"id\", \"at\": [x0, y0, z0], \"face\": \"+z\"} (at = the lowest corner, face = which way its front points: +x, -x, +z, -z). Without a drawing in js/products.js it shows as a plain box of the right size.",
+
+ "ridgid-of45200ss": {
+  "name": "RIDGID OF45200SS compressor",
+  "description": "4.5 gal. portable electric quiet air compressor",
+  "url": "https://www.homedepot.com/p/RIDGID-4-5-Gal-Portable-Electric-Quiet-Air-Compressor-OF45200SS/300779816",
+  "size": {"width": 15.6, "depth": 23, "height": 21.3},
+  "weightLb": 61,
+  "sources": ["https://homefixated.com/ridgid-quiet-compressor-review/", "https://www.ridgid.com/pr/en/electric-quiet-compressor", "https://www.manualslib.com/manual/2012850/Ridgid-Of45200ss.html?page=9"],
+  "confidence": {"size": "third party; listings conflict (another says 12 x 20 x 19), larger one used", "weight": "maker's page as quoted in search results (another listing says 66)", "shape": "estimate from written descriptions"}
+ },
+
+ "makita-ls1019l": {
+  "name": "Makita LS1019L miter saw",
+  "description": "10 in. dual-bevel sliding compound miter saw with laser",
+  "url": "https://www.homedepot.com/p/Makita-15-Amp-10-in-Dual-Bevel-Sliding-Compound-Miter-Saw-with-Laser-LS1019L/302717166",
+  "size": {"width": 25.375, "depth": 31.75, "height": 26},
+  "weightLb": 57.9,
+  "sources": ["https://makitatools.com/products/details/LS1019L", "https://images.toolsid.com/makita/items/pdf/ls1019l-manual.pdf"],
+  "confidence": {"size": "official (Makita L x W x H; reading L as front to back is mine)", "weight": "official", "shape": "drawn after the manual's line drawings; proportions estimated"},
+  "cutHeight": 3.5,
+    "inUse": {"behind": 0, "frontReach": 8, "note": "The slide poles are fixed and run forward, so nothing goes behind the saw. Extra reach of the handle past the front at full pull is an estimate."}
+ },
+
+ "skilsaw-spt99t-01": {
+  "name": "SKILSAW SPT99T-01 table saw",
+  "description": "8-1/4 in. portable worm drive table saw",
+  "url": "https://www.acmetools.com/skilsaw-8-1-4in-portable-worm-drive-table-saw-with-blade-spt99t-01/039725000088.html",
+  "size": {"width": 23.5, "depth": 21.5, "height": 13},
+  "weightLb": 44,
+  "sources": ["https://www.skil.com/portable-worm-drive-table-saw-spt99t-01/", "https://www.zoro.com/skil-skilsaw-15-amp-8-14-portable-worm-drive-table-saw-spt99t-01/i/G021862219/"],
+  "confidence": {"size": "third party (retailer listings as quoted in search results; pages not opened)", "weight": "third party (one listing says 51)", "shape": "estimate; no picture or description of the layout was readable"},
+  "cutHeight": 11.4,
+    "inUse": {"aboveHeight": 6, "railReach": 13, "note": "Stored size, blade lowered and guard off. Set up to cut, the guard stands about 6 in higher and the rip rails reach about 13 in further right (both estimates), plus room for the board in front and behind."}
+ }
+}

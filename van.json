@@ -1,0 +1,83 @@
+{
+ "about": "2026 Ford Transit T-250 Cargo Van, medium roof, 148 in wheelbase, regular body (Ford calls this length 'Long'), single rear wheels. Inches. x = 0 at the rear edge of the cargo floor, positive toward the front. y = 0 at the cargo floor, up. z = 0 on the centerline, positive toward the passenger side. src: official (Ford), drawing (scaled by eye from a Ford drawing), third (third party), est (estimate). See measurements.md.",
+
+ "cargo": {
+  "floorLength": {"v": 143.7, "src": "official"},
+  "beltLength": {"v": 133.6, "src": "official"},
+  "maxWidth": {"v": 70.2, "src": "third"},
+  "maxWidthHeight": {"v": 30, "src": "est"},
+  "floorWidth": {"v": 68, "src": "third"},
+  "height": {"v": 72.0, "src": "official"},
+  "loadHeight": {"v": 28.7, "src": "official"}
+ },
+ "wheelWell": {
+  "between": {"v": 54.8, "src": "official"},
+  "length": {"v": 35, "src": "third"},
+  "height": {"v": 11, "src": "third"},
+  "fromRear": {"v": 19.5, "src": "third"},
+  "profile": {"src": "drawing", "fractionOfLengthAndHeight": [[0, 0], [0.06, 0.45], [0.23, 0.93], [0.32, 1], [0.72, 1], [0.8, 0.9], [1, 0]]},
+  "cornerRadius": {"v": 3, "src": "est"}
+ },
+ "rearDoor": {
+  "width": {"v": 61.7, "src": "official"},
+  "height": {"v": 64.9, "src": "official"},
+  "openAngle": {"v": 180, "src": "official"},
+  "cornerRadius": {"v": 5, "src": "est"},
+  "faceX": {"v": -5, "src": "est"},
+  "sillDrop": {"v": 2, "src": "est"}
+ },
+ "sideDoor": {
+  "width": {"v": 51.2, "src": "official"},
+  "height": {"v": 63.0, "src": "official"},
+  "fromRear": {"v": 82.5, "src": "third"},
+  "cornerRadius": {"v": 8, "src": "drawing"},
+  "popOut": {"v": 6, "src": "est"},
+  "travel": {"v": 52, "src": "est"}
+ },
+ "stepWell": {"src": "est", "inset": 9, "drop": 8},
+ "cabDoor": {"src": "est", "openAngle": 68, "hingeX": 193, "outline": [[146, -8], [192, -8], [193, 30], [172, 57], [163, 62], [146, 62]]},
+ "wallProfile": {"src": "est", "heightAndHalfWidth": [[0, 34], [11, 34.4], [30, 35.1], [48, 34.2], [58, 32.9], [65, 31.3], [69, 27], [71.2, 17], [72, 0]]},
+ "structure": {"src": "drawing", "comment": "Inner wall steel. members and pockets are [x0, x1, y0, y1]; beads are x positions.", "depth": 1.4, "beadY": [33, 57],
+  "driver": {
+   "members": [[0, 6, 0, 66], [7, 10, 25, 60.5], [35.5, 38.5, 25, 60.5], [74, 80, 0, 66], [134, 140, 0, 66], [6, 134, 20, 25], [6, 134, 60.5, 66]],
+   "pockets": [[23, 29, 13, 19], [33, 40, 13, 19], [43.5, 57, 13, 19], [60, 71, 4, 19], [84.5, 96, 3, 19], [101, 112.5, 3, 19], [117, 127, 3, 19]],
+   "beads": [22.9, 49.6, 61, 94, 106.4, 119.3]},
+  "passenger": {
+   "members": [[0, 6, 0, 66], [7, 9, 25, 60.5], [34.5, 37, 25, 60.5], [73, 82.5, 0, 66], [133.7, 140, 0, 66], [6, 73, 20, 25], [6, 73, 60.5, 66], [82.5, 133.7, 63.5, 68]],
+   "pockets": [[8, 16, 4, 19], [18, 26.5, 13, 19], [33.7, 40, 13, 19], [43, 57, 13, 19], [58.7, 70, 4, 19]],
+   "beads": [22, 49, 60]}
+ },
+ "roofBows": {"src": "drawing", "x": [1.8, 16.5, 37, 77, 106.5, 137], "width": 3, "depth": 1.2},
+ "floorRibs": {"src": "est", "z": [-25, -18.5, -12, -5.5, 5.5, 12, 18.5, 25], "width": 2, "height": 0.25, "x": [9, 136]},
+ "fixingPoints": {"src": "drawing", "comment": "Ford's recommended racking fixing locations. Upper ones are not structural (30 kg / 66 lb max).", "upperY": 63.3, "lowerY": 21, "size": [5.5, 2.4],
+  "driver": {"upper": [18.4, 43, 62.4, 87, 121], "lower": [29.8, 60.2, 98, 118]},
+  "passenger": {"upper": [18, 43, 63], "lower": [29.7, 60]}
+ },
+ "dRings": {"src": "drawing", "comment": "[x, z]. Five per side as in Ford figure E175810; positions read from its perspective view.", "points": [[10, -31.5], [60, -31.5], [87, -31.5], [129, -31.5], [141, -31.5], [10, 31.5], [60, 31.5], [87, 31.5], [120, 23.5], [141, 31.5]]},
+
+ "exterior": {
+  "length": {"v": 235.5, "src": "official"},
+  "height": {"v": 101.3, "src": "official"},
+  "width": {"v": 81.3, "src": "official"},
+  "mirrorWidth": {"v": 97.4, "src": "official"},
+  "wheelbase": {"v": 147.6, "src": "official"},
+  "frontOverhang": {"v": 40.3, "src": "official"},
+  "rearOverhang": {"v": 47.6, "src": "official"},
+  "frontTrack": {"v": 68.2, "src": "official"},
+  "rearTrack": {"v": 68.6, "src": "official"},
+  "rearFloorToBumper": {"v": 9, "src": "est"},
+  "tireDiameter": {"v": 28.0, "src": "est"},
+  "tireWidth": {"v": 9.3, "src": "est"}
+ },
+ "outline": {
+  "src": "est",
+  "comment": "Side view. Roof/hood line and underside as [x, y] points. The first and last x are set from length and rearFloorToBumper in code.",
+  "top": [[-9, 66], [-5, 70], [0, 72.3], [6, 72.6], [40, 72.6], [120, 72.6], [145, 72.3], [160, 66.5], [172, 58], [197, 33], [214, 26], [224, 18], [226.5, 10]],
+  "bottom": [[-9, -12], [200, -12], [214, -14], [226.5, -13]],
+  "cabWindow": [[152, 32], [190, 32], [170, 54], [163, 59], [152, 60]],
+  "windshield": {"fromX": 170, "toX": 197},
+  "noseTaperFromX": 196,
+  "noseHalfWidth": 33
+ },
+ "seats": {"src": "est", "x": 158, "z": 19, "width": 20, "depth": 19, "seatHeight": 13, "backHeight": 30}
+}

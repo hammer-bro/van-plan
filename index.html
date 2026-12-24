@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Van plan: 2026 Transit 250, medium roof, 148 in</title>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div id="hud">
+ <b>2026 Transit 250 cargo, medium roof, 148 in</b>
+ <span id="viewName"></span>
+ <div class="row" role="group" aria-label="Drive or work">
+  <button data-mode="drive" title="Everything stowed and latched">Drive</button><button data-mode="work" title="Set up on site">Work</button>
+ </div>
+ <div class="row" role="group" aria-label="Lights and screen">
+  <button id="lights" title="LED lights (L)">Lights</button><button id="hide" title="Hide everything (H)">Hide</button>
+ </div>
+</div>
+<div id="bottom">
+ <div id="doorbar"><button id="allDoors">All doors<small>Open</small></button></div>
+</div>
+<button id="show" aria-label="Show controls" title="Show controls (H)"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg></button>
+<div id="labels"></div>
+<script type="importmap">{"imports":{"three":"./vendor/three.module.js"}}</script>
+<script type="module" src="js/main.js"></script>
+</body></html>
